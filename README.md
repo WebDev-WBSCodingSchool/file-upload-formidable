@@ -24,7 +24,7 @@ Currently, this fullstack application allows a user to update their profile, but
 ## Getting started - Frontend
 
 1. Open up a second terminal, and `cd` into the **frontend** directory and run `npm i` to install the dependencies
-2. Rename `.env.local.example` to `.env.local`
+2. Rename `.env.local.example` to `.env.local`. It sets `VITE_API_URL` to the backend's address, `http://localhost:3000`
 3. Run `npm run dev` to start the development server (make sure your backend server is also running)
 4. Take some time to familiarize yourself with the app, and try updating a user via the form (you will have to add the `id` of a currently existing user)
 
