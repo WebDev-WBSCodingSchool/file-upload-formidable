@@ -16,4 +16,7 @@ app.use('*splat', notFoundHandler);
 
 app.use(errorHandler);
 
-app.listen(port, () => console.log(`Server is running on port http://localhost:${port}`));
+app.listen(port, error => {
+  if (error) throw error;
+  console.log(`Server is running on port http://localhost:${port}`);
+});
